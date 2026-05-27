@@ -1,0 +1,3 @@
+cd /Users/didi/Downloads/bedtime-stories
+git remote add origin https://github.com/YOUR_USER/YOUR_REPO.git
+git push -u origin main
